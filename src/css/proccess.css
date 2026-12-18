@@ -672,8 +672,7 @@
 }
 
 
-.card-footer button,
-.card-footer .card-action {
+.card-footer button {
   display: flex;
 
   align-items: center;
@@ -691,11 +690,9 @@
   font-weight: 700;
 
   cursor: pointer;
-  text-decoration: none;
 }
 
-.card-footer button svg,
-.card-footer .card-action svg {
+.card-footer button svg {
   font-size: 10px;
 }
 

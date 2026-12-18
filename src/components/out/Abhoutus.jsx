@@ -1,5 +1,4 @@
-import { Link } from "react-router-dom";
-import { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 
 import hr from "../../assets/gunjan 1.jpeg";
 
@@ -427,9 +426,8 @@ export default function Abhoutus() {
             "
           >
 
-            <Link
-              to="/about"
-              className="no-underline 
+            <button
+              className="
                 h-[55px]
                 px-[27px]
                 rounded-lg
@@ -450,12 +448,11 @@ export default function Abhoutus() {
               "
             >
               READ MORE ABOUT CLINIC →
-            </Link>
+            </button>
 
 
-            <Link
-              to="/contact"
-              className="no-underline 
+            <button
+              className="
                 h-[55px]
                 min-w-[235px]
                 px-[27px]
@@ -475,7 +472,7 @@ export default function Abhoutus() {
               "
             >
               BOOK CONSULTATION
-            </Link>
+            </button>
 
           </div>
 
@@ -703,7 +700,6 @@ export default function Abhoutus() {
 
             <div
               key={index}
-              id={item.title === "IUI Treatments Performed" ? "iui-treatment" : undefined}
               className={`
                 h-[105px]
                 min-h-[105px]

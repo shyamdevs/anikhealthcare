@@ -1,3 +1,4 @@
+import React from "react";
 import LaparoscopicSurgeries from "../../components/services/Laparoscopic";
 import Navbar from "../../Layout/Navbar";
 import Footer from "../../Layout/Footer";

@@ -1,3 +1,4 @@
+import React from "react";
 
 // Diagrams ke liye SVG illustrations (Aap chahein toh directly images bhi use kar sakte hain)
 const DiagramStageA = () => (
@@ -95,7 +96,7 @@ const IvfTreatment = () => {
   ];
 
   return (
-    <section id="ivf-treatment" className="w-full scroll-mt-28 bg-white py-12 px-4 sm:px-8 lg:px-14 font-sans text-[#334155]">
+    <section className="w-full bg-white py-12 px-4 sm:px-8 lg:px-14 font-sans text-[#334155]">
       <div className="max-w-[1320px] mx-auto grid grid-cols-1 lg:grid-cols-[440px_1fr] gap-12 lg:gap-16 items-start">
         
         {/* ================= LEFT COLUMN: CLINICAL PROTOCOL ILLUSTRATIONS ================= */}
@@ -130,7 +131,7 @@ const IvfTreatment = () => {
             </div>
 
             {/* Stage B Card */}
-            <div id="icsi-procedures" className="scroll-mt-28 bg-white border border-[#edf2f7] rounded-2xl p-5 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
+            <div className="bg-white border border-[#edf2f7] rounded-2xl p-5 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
               <div className="flex items-center justify-between mb-4">
                 <span className="w-6 h-6 rounded-full bg-[#2c3e50] text-white text-xs font-bold flex items-center justify-center">
                   B
@@ -221,7 +222,7 @@ const IvfTreatment = () => {
           </div>
 
           {/* Section: Why Choose Anik IVF Center */}
-          <div id="why-choose-us" className="mb-10 scroll-mt-28">
+          <div className="mb-10">
             <div className="flex items-center gap-2.5 mb-5">
               <span className="w-1 h-5 bg-[#2c3e50] rounded-sm"></span>
               <h2 className="text-xl sm:text-[22px] font-serif font-bold text-[#1a2836]">
@@ -231,11 +232,7 @@ const IvfTreatment = () => {
 
             <div className="space-y-4">
               {choosePoints.map((item, index) => (
-                <div
-                  key={index}
-                  id={item.title === "State-of-the-Art Embryology Laboratory" ? "embryology-care" : undefined}
-                  className="flex scroll-mt-28 items-start gap-3"
-                >
+                <div key={index} className="flex items-start gap-3">
                   <span className="text-[#2c3e50] text-sm mt-0.5 shrink-0 font-bold">
                     ✓
                   </span>

@@ -1,8 +1,8 @@
-import { Link } from "react-router-dom";
-import { useState } from "react";
+import React, { useState } from "react";
 import "../../css/proccess.css";
 
 import {
+  FaCircleCheck,
   FaArrowLeft,
   FaArrowRight,
 } from "react-icons/fa6";
@@ -19,8 +19,6 @@ const journeySteps = [
     badge: "Instant Response within 2 Hours",
     tags: ["Zero Wait Time", "Confidential Helpline"],
     action: "Chat on WhatsApp",
-    actionTo: "https://wa.me/919660760713",
-    externalAction: true,
   },
 
   {
@@ -34,7 +32,6 @@ const journeySteps = [
     badge: "45-Minute Fertility Audit",
     tags: ["AMH & Semen Analysis", "Root-Cause Evaluation"],
     action: "Book Consultation",
-    actionTo: "/contact",
   },
 
   {
@@ -48,7 +45,6 @@ const journeySteps = [
     badge: "Personalized Protocol",
     tags: ["Daily Monitoring", "Hormonal Support"],
     action: "View Protocol",
-    actionTo: "/ivf-center",
   },
 
   {
@@ -62,7 +58,6 @@ const journeySteps = [
     badge: "Regular Monitoring",
     tags: ["Ultrasound", "Hormone Testing"],
     action: "View Monitoring",
-    actionTo: "/ivf-center",
   },
 
   {
@@ -76,7 +71,6 @@ const journeySteps = [
     badge: "Same-Day Procedure",
     tags: ["Safe Procedure", "Expert Team"],
     action: "Learn More",
-    actionTo: "/ivf-center",
   },
 
   {
@@ -90,7 +84,6 @@ const journeySteps = [
     badge: "Advanced Embryology Lab",
     tags: ["IVF / ICSI", "Embryo Culture"],
     action: "Explore Lab",
-    actionTo: "/ivf-center#embryology-care",
   },
 
   {
@@ -104,7 +97,6 @@ const journeySteps = [
     badge: "Painless Procedure",
     tags: ["Ultrasound Guided", "Expert Care"],
     action: "Learn More",
-    actionTo: "/ivf-center",
   },
 
   {
@@ -118,7 +110,6 @@ const journeySteps = [
     badge: "12–14 Days After Transfer",
     tags: ["Beta-hCG Test", "Pregnancy Support"],
     action: "Get Support",
-    actionTo: "/contact",
   },
 ];
 
@@ -330,22 +321,10 @@ function Process() {
 
               </div>
 
-              {active.externalAction ? (
-                <a
-                  href={active.actionTo}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="card-action"
-                >
-                  {active.action}
-                  <FaArrowRight />
-                </a>
-              ) : (
-                <Link to={active.actionTo} className="card-action">
-                  {active.action}
-                  <FaArrowRight />
-                </Link>
-              )}
+              <button type="button">
+                {active.action}
+                <FaArrowRight />
+              </button>
 
             </div>
 

@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import React from "react";
 import "../../css/wel.css";
 import clinicVideo from "../../assets/g8.mp4";
 
@@ -98,14 +98,14 @@ function Wel() {
           {/* Buttons */}
           <div className="welcome-buttons">
 
-            <Link to="/contact" className="consult-btn">
+            <button className="consult-btn">
               Consult Dr. Gunjan Agarwal
               <FaArrowRight />
-            </Link>
+            </button>
 
-            <Link to="/services" className="treatment-btn">
+            <button className="treatment-btn">
               Explore Treatments
-            </Link>
+            </button>
 
           </div>
         </div>

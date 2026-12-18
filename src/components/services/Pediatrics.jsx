@@ -1,3 +1,4 @@
+import React from "react";
 // import pediatricImg from "../assets/pediatrics.jpg"; // Yahan apni image ka path lagayein
 
 const Pediatrics = () => {

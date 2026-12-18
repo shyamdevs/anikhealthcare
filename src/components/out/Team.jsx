@@ -1,4 +1,5 @@
-import "../../css/team.css";
+import React from "react";
+import "/src/css/team.css";
 
 import {
   FaCircleCheck,

@@ -1,3 +1,4 @@
+import React from "react";
 import Navbar from "../../Layout/Navbar";
 import PediatricSpectrum from "../../components/services/Specialized";
 import Pediatrics from "../../components/services/Pediatrics";

@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
-import "../../css/center.css";
+import React, { useEffect, useState } from "react";
+import "/src/css/center.css";
 import {
   FaCircleCheck,
   FaGraduationCap,

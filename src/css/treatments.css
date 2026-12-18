@@ -1,0 +1,134 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.treatments-section {
+  width: 100%;
+  padding: 65px 18px 70px;
+  background: #f7f9f9;
+}
+
+.treatments-heading {
+  max-width: 900px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.treatments-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  line-height: 1.2;
+  color: #202936;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.treatments-heading h2 span {
+  color: #405766;
+}
+
+.treatments-heading p {
+  font-size: 21px;
+  line-height: 1.5;
+  color: #515b66;
+  margin: 0;
+}
+
+.treatments-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.treatment-card {
+  background: #fff;
+  border: 1px solid #d8dddd;
+  border-radius: 14px;
+  padding: 36px 37px;
+  min-height: 315px;
+  transition: all 0.3s ease;
+}
+
+.treatment-card:hover {
+  border-color: #405766;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.10);
+  transform: translateY(-3px);
+}
+
+.treatment-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #354f5e;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  margin-bottom: 27px;
+}
+
+.treatment-card h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 600;
+  margin: 0 0 16px;
+  color: #242b36;
+}
+
+.treatment-card p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: #555d66;
+  margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .treatments-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+
+  .treatments-heading h2 {
+    font-size: 32px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .treatments-section {
+    padding: 45px 16px;
+  }
+
+  .treatments-heading {
+    margin-bottom: 35px;
+  }
+
+  .treatments-heading h2 {
+    font-size: 27px;
+  }
+
+  .treatments-heading p {
+    font-size: 16px;
+  }
+
+  .treatments-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .treatment-card {
+    padding: 28px 25px;
+    min-height: auto;
+  }
+
+  .treatment-card h3 {
+    font-size: 21px;
+  }
+
+  .treatment-card p {
+    font-size: 16px;
+  }
+}

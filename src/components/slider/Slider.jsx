@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useState } from "react";
+
+import React, { useCallback, useEffect, useState } from "react";
 
 import hero from "../../assets/ChatGPT Image Sep 18, 2026, 10_53_39 AM.png";
 import hero1 from "../../assets/ChatGPT Image Sep 18, 2026, 10_55_46 AM.png";
@@ -32,31 +33,22 @@ function Slider() {
     if (isPaused) return;
 
     const interval = setInterval(nextSlide, AUTOPLAY_DELAY);
-
     return () => clearInterval(interval);
   }, [isPaused, nextSlide]);
 
   // Keyboard navigation
   useEffect(() => {
     const handleKeyDown = (event) => {
-      if (event.key === "ArrowLeft") {
-        prevSlide();
-      }
-
-      if (event.key === "ArrowRight") {
-        nextSlide();
-      }
+      if (event.key === "ArrowLeft") prevSlide();
+      if (event.key === "ArrowRight") nextSlide();
     };
 
     window.addEventListener("keydown", handleKeyDown);
-
-    return () => {
-      window.removeEventListener("keydown", handleKeyDown);
-    };
+    return () => window.removeEventListener("keydown", handleKeyDown);
   }, [nextSlide, prevSlide]);
 
   return (
-    <div className="mt-4 mb-10">
+    <div className="mt-6 mb-10 w-full m-0 p-0">
       <section
         className="relative w-full overflow-hidden bg-white"
         aria-label="Image carousel"
@@ -64,7 +56,8 @@ function Slider() {
         onMouseLeave={() => setIsPaused(false)}
       >
         {/* Slider */}
-        <div className="relative w-full h-full aspect-[16/7] overflow-hidden">
+        <div className="relative w-full aspect-[16/6] overflow-hidden">
+
           {/* Slides Track */}
           <div
             className="flex h-full w-full transition-transform duration-700 ease-in-out"
@@ -80,7 +73,7 @@ function Slider() {
                 <img
                   src={slide}
                   alt={`Carousel slide ${index + 1}`}
-                  className="h-full w-full select-none object-cover object-center"
+                  className="h-full w-full select-none object-fill object-center"
                   draggable="false"
                 />
               </div>
@@ -149,7 +142,6 @@ function Slider() {
                   h-1.5 rounded-full
                   transition-all duration-300
                   focus:outline-none focus:ring-2 focus:ring-white
-
                   ${
                     currentSlide === index
                       ? "w-8 bg-white sm:w-10"
@@ -159,6 +151,7 @@ function Slider() {
               />
             ))}
           </div>
+
         </div>
       </section>
     </div>

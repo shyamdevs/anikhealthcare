@@ -1,0 +1,186 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+.fertility-section {
+  width: 100%;
+  background: #f7f9f9;
+  padding: 42px 20px;
+}
+
+.fertility-header {
+  max-width: 750px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.fertility-badge {
+  display: inline-block;
+  background: #e9eff2;
+  color: #354f5e;
+  padding: 5px 16px;
+  border-radius: 30px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.fertility-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  line-height: 1.12;
+  font-weight: 700;
+  color: #202936;
+  margin: 0 0 17px;
+}
+
+.fertility-header h2 span {
+  color: #405766;
+}
+
+.fertility-header p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #535c66;
+  margin: 0;
+}
+
+.fertility-list {
+  max-width: 938px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fertility-card {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+  background: #ffffff;
+  border: 1px solid #d8dddd;
+  border-radius: 13px;
+  padding: 25px 25px;
+  min-height: 152px;
+  transition: all 0.3s ease;
+}
+
+.fertility-card:hover {
+  border-color: #405766;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+  transform: translateY(-2px);
+}
+
+.fertility-icon-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 48px;
+  gap: 8px;
+}
+
+.fertility-number {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #35434e;
+}
+
+.fertility-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #354f5e;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+}
+
+.fertility-content {
+  flex: 1;
+}
+
+.fertility-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #252c37;
+  margin: 0 0 8px;
+}
+
+.fertility-content p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #555d66;
+  margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .fertility-header h2 {
+    font-size: 32px;
+  }
+
+  .fertility-card {
+    padding: 22px;
+    min-height: auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .fertility-section {
+    padding: 40px 15px;
+  }
+
+  .fertility-header {
+    margin-bottom: 35px;
+  }
+
+  .fertility-header h2 {
+    font-size: 27px;
+  }
+
+  .fertility-header p {
+    font-size: 15px;
+  }
+
+  .fertility-list {
+    gap: 14px;
+  }
+
+  .fertility-card {
+    gap: 14px;
+    padding: 20px 15px;
+    align-items: flex-start;
+  }
+
+  .fertility-icon-area {
+    width: 42px;
+  }
+
+  .fertility-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .fertility-content h3 {
+    font-size: 17px;
+  }
+
+  .fertility-content p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}

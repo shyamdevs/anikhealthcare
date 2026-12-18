@@ -381,8 +381,7 @@
   margin-top: 14px;
 }
 
-.cta-buttons button,
-.cta-buttons a {
+.cta-buttons button {
   border: 0;
 
   padding: 7px 16px;
@@ -398,15 +397,11 @@
   font-weight: 700;
 
   cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  text-decoration: none;
 
   transition: 0.25s ease;
 }
 
-.cta-buttons button:hover,
-.cta-buttons a:hover {
+.cta-buttons button:hover {
   transform: translateY(-2px);
 
   background: #f1f5f9;

@@ -1,3 +1,4 @@
+import React from "react";
 import gynaeImage from "../../assets/g5.jpeg"; 
 
 const GynaecologySection = () => {
@@ -159,7 +160,7 @@ const GynaecologySection = () => {
             </div>
 
             {/* Full Width 5th Card: Hormonal Balance & Menopause */}
-            <div id="pcos-care" className="scroll-mt-28 bg-white border border-[#e2e8f0] rounded-xl p-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] flex items-start gap-3">
+            <div className="bg-white border border-[#e2e8f0] rounded-xl p-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] flex items-start gap-3">
               <span className="text-[#2c3e50] text-xs font-bold mt-0.5">✓</span>
               <div>
                 <h3 className="text-xs font-bold text-[#1a2836] mb-1">

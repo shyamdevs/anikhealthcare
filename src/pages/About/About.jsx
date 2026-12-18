@@ -1,4 +1,6 @@
+import React from "react";
 import Abhoutus from "../../components/out/Abhoutus";
+import Team from "../../components/out/Team";
 import Navbar from "../../Layout/Navbar";
 import Footer from "../../Layout/Footer";
 import Gunjan from "../../components/out/Gunjan";
@@ -11,9 +13,7 @@ function About() {
         <>
        <Navbar/>
        <Abhoutus/>
-       <div id="doctor-profile" className="scroll-mt-28">
-         <Gunjan/>
-       </div>
+       <Gunjan/>
       <Healthcare/>
 
        

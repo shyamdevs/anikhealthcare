@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React, { useState } from "react";
 import Navbar from "../../Layout/Navbar";
 import Footer from "../../Layout/Footer";
 
@@ -159,9 +159,9 @@ const ContactAppointment = () => {
                 </div>
 
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=382%2C+Rani+Sati+Nagar%2C+Ajmer+Road%2C+Jaipur%2C+Rajasthan+302019"
+                  href="https://maps.google.com"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noreferrer"
                   className="bg-white hover:bg-gray-50 border border-gray-200 text-[#334155] text-[11px] font-medium px-3 py-1.5 rounded-lg flex items-center gap-1 shadow-xs transition"
                 >
                   Open in Google Maps ↗
@@ -221,7 +221,7 @@ const ContactAppointment = () => {
             </div>
 
             {/* Form */}
-            <form id="appointment-form" onSubmit={handleSubmit} className="scroll-mt-28 space-y-4">
+            <form onSubmit={handleSubmit} className="space-y-4">
               
               {/* Patient Name */}
               <div>

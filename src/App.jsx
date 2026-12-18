@@ -1,8 +1,29 @@
-import './App.css';
-import AppRoute from './Route/AppRoute';
+
+import './App.css'
+import Healthcare from './components/out/Healthcare'
+import About from './pages/About/About'
+import Home from './pages/Home/Home'
+import AppRoute from './Route/AppRoute'
+
+
+
 
 function App() {
-  return <AppRoute />;
+  
+  return (
+    <>
+
+   
+<AppRoute/>
+
+  
+
+   
+   
+   
+ 
+    </>
+  )
 }
 
-export default App;
+export default App

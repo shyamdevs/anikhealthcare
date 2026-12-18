@@ -1,9 +1,10 @@
-import { Link } from "react-router-dom";
+import React from "react";
 import "../../css/healthcare.css";
 
 import hospitalImg from "../../assets/modern_multi_storey_flagship_multispeciality_hospital_and_fertility_centre.png";
 import doctorImg from "../../assets/female_senior_doctor_specialist_in_clinical_consultation_room_reviewing.png";
 import opdImg from "../../assets/advanced_modular_operating_theatre_and_intensive_critical_care_unit_ot_icu.png";
+import surgeryImg from "../../assets/state_of_the_art_cleanroom_ivf_laboratory_and_diagnostic_centre_embryologists.png";
 import labImg from "../../assets/diverse_multidisciplinary_board_of_medical_specialists_and_fertility_doctors.png";
 import teamImg from "../../assets/professional_medical_team_portrait_of_senior_doctors_fertility_specialists_and.png";
 
@@ -271,17 +272,13 @@ function Healthcare() {
 
           <div className="cta-buttons">
 
-            <Link to="/contact">
+            <button>
               📅 Schedule an Appointment
-            </Link>
+            </button>
 
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=382%2C+Rani+Sati+Nagar%2C+Ajmer+Road%2C+Jaipur%2C+Rajasthan+302019"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <button>
               📍 Locate Clinic
-            </a>
+            </button>
 
           </div>
 

@@ -1,3 +1,4 @@
+import React from "react";
 // import otImg from "../assets/laparoscopic-ot.jpg"; // Yahan apni operation theatre image ka path provide karein
 
 const LaparoscopicSurgeries = () => {

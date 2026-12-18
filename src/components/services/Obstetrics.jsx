@@ -1,3 +1,4 @@
+import React from "react";
 import obstetricsDoctorImg from "../../assets/g5.jpeg"; 
 
 const Obstetrics = () => {
