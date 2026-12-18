@@ -66,7 +66,7 @@ const FertilityServices = () => {
   ];
 
   const whatsappLink =
-    "https://wa.me/919876543210?text=Hello%2C%20I%20want%20to%20know%20about%20your%20fertility%20services.";
+    "https://wa.me/919660760713 ?text=Hello%2C%20I%20want%20to%20know%20about%20your%20fertility%20services.";
 
   return (
     <section className="fertility-services">
